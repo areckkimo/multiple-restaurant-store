@@ -45,6 +45,11 @@
 			path = RestaurantAUITests;
 			sourceTree = "<group>";
 		};
+		EB9A22302E82E6D800571A1A /* api */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = api;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,6 +80,7 @@
 		EB9A21DB2E817EF600571A1A = {
 			isa = PBXGroup;
 			children = (
+				EB9A22302E82E6D800571A1A /* api */,
 				EB9A21E62E817EF600571A1A /* RestaurantA */,
 				EB9A21F72E817EF800571A1A /* RestaurantATests */,
 				EB9A22012E817EF800571A1A /* RestaurantAUITests */,
@@ -109,6 +115,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				EB9A21E62E817EF600571A1A /* RestaurantA */,
+				EB9A22302E82E6D800571A1A /* api */,
 			);
 			name = RestaurantA;
 			packageProductDependencies = (

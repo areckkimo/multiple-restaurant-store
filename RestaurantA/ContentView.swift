@@ -1,21 +1,18 @@
-//
-//  ContentView.swift
-//  RestaurantA
-//
-//  Created by Eric Chen on 9/22/25.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            MenuListView()
+                .tabItem {
+                    Label("Menu", systemImage: "list.bullet.rectangle")
+                }
+
+            StoreInfoView()
+                .tabItem {
+                    Label("Store", systemImage: "building.2")
+                }
         }
-        .padding()
     }
 }
 
